@@ -1,0 +1,544 @@
+<!-- 🧠 Ficha de Acesso VIP — Super Live de Black Friday (O Bom do Alzheimer) -->
+<section class="lc-form-wrap" id="ficha-acesso-vip-superlive" lang="pt-BR">
+  <h2 class="lc-title">🧠 Ficha de Acesso VIP — Super Live de Black Friday (O Bom do Alzheimer)</h2>
+  <p class="lc-intro">
+    Antes de te liberar para o grupo exclusivo do WhatsApp, quero te conhecer um pouquinho melhor.
+  </p>
+  <p class="lc-intro">
+    Isso me ajuda a personalizar os conteúdos da Super Live e te enviar materiais que realmente façam sentido pra sua realidade.
+  </p>
+  <p class="lc-intro">
+    É rápido — leva menos de 2 minutos e garante seu acesso total ao evento. <strong>* indica obrigatório</strong>.
+  </p>
+
+  <!-- PROGRESSO -->
+  <div class="lc-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Progresso do formulário">
+    <div class="lc-progress-bar"></div>
+    <div class="lc-progress-text">Pergunta 1 de 14</div>
+  </div>
+
+  <form id="lc-form" novalidate>
+    <!-- Honeypot (anti-spam) -->
+    <input type="text" name="website" id="lc-website" class="lc-hp" autocomplete="off" tabindex="-1" aria-hidden="true">
+
+    <!-- Hotfix temporário: backend antigo pode exigir "maior_expectativa" -->
+    <input type="hidden" id="maior_expectativa" name="maior_expectativa" value="(coletado na Super Live)">
+
+    <!-- STEP 1: E-mail (contato) -->
+    <div class="lc-step" data-step="1">
+      <div class="lc-field">
+        <label for="email"><span class="lc-required">*</span> Endereço de e-mail</label>
+        <input type="email" id="email" name="email" required placeholder="seuemail@exemplo.com">
+        <small class="lc-error" data-for="email"></small>
+      </div>
+    </div>
+
+    <!-- STEP 2: Nome -->
+    <div class="lc-step" data-step="2">
+      <div class="lc-field">
+        <label for="nome"><span class="lc-required">*</span> Seu nome</label>
+        <input type="text" id="nome" name="nome" required placeholder="Seu nome completo">
+        <small class="lc-error" data-for="nome"></small>
+      </div>
+    </div>
+
+    <!-- STEP 3: Idade -->
+    <div class="lc-step" data-step="3">
+      <fieldset class="lc-field">
+        <legend><span class="lc-required">*</span> Sua idade</legend>
+        <div class="lc-options lc-columns">
+          <label><input type="radio" name="idade" value="Menos de 30 anos" required> Menos de 30 anos</label>
+          <label><input type="radio" name="idade" value="Entre 30 e 40 anos"> Entre 30 e 40 anos</label>
+          <label><input type="radio" name="idade" value="Entre 40 e 50 anos"> Entre 40 e 50 anos</label>
+          <label><input type="radio" name="idade" value="Entre 50 e 60 anos"> Entre 50 e 60 anos</label>
+          <label><input type="radio" name="idade" value="Entre 60 e 70 anos"> Entre 60 e 70 anos</label>
+          <label><input type="radio" name="idade" value="Mais de 70 anos"> Mais de 70 anos</label>
+        </div>
+        <small class="lc-error" data-for="idade"></small>
+      </fieldset>
+    </div>
+
+    <!-- STEP 4: Cuida de alguém -->
+    <div class="lc-step" data-step="4">
+      <fieldset class="lc-field">
+        <legend><span class="lc-required">*</span> Você cuida de alguém com Alzheimer ou outra demência?</legend>
+        <div class="lc-options">
+          <label><input type="radio" name="cuida" value="Eu cuido de um FAMILIAR" required> Eu cuido de um FAMILIAR</label>
+          <label><input type="radio" name="cuida" value="Eu cuido de um paciente - sou cuidadora profissional"> Eu cuido de um paciente — sou cuidadora profissional</label>
+          <label><input type="radio" name="cuida" value="Não cuido mas sou profissional da área de saúde"> Não cuido, mas sou profissional da área de saúde</label>
+          <label><input type="radio" name="cuida" value="Não cuido mas quero aprender"> Não cuido, mas quero aprender</label>
+        </div>
+        <small class="lc-error" data-for="cuida"></small>
+      </fieldset>
+    </div>
+
+    <!-- STEP 5: Plano de saúde -->
+    <div class="lc-step" data-step="5">
+      <fieldset class="lc-field">
+        <legend><span class="lc-required">*</span> A pessoa idosa que você cuida que tem Alzheimer ou outra demência, tem plano de saúde?</legend>
+        <div class="lc-options">
+          <label><input type="radio" name="plano" value="Sim, tem plano de saúde." required> Sim, tem plano de saúde.</label>
+          <label><input type="radio" name="plano" value="Não tem plano de saúde."> Não tem plano de saúde.</label>
+        </div>
+        <small class="lc-error" data-for="plano"></small>
+      </fieldset>
+    </div>
+
+    <!-- STEP 6: Renda -->
+    <div class="lc-step" data-step="6">
+      <fieldset class="lc-field">
+        <legend><span class="lc-required">*</span> Por favor, me diga sua renda mensal (aproximada)</legend>
+        <div class="lc-options lc-columns">
+          <label><input type="radio" name="renda" value="Até R$1.500,00" required> Até R$1.500,00</label>
+          <label><input type="radio" name="renda" value="Entre R$1.500 E R$3.000,00"> Entre R$1.500 E R$3.000,00</label>
+          <label><input type="radio" name="renda" value="Entre R$3.000 E R$5.000,00"> Entre R$3.000 E R$5.000,00</label>
+          <label><input type="radio" name="renda" value="Entre R$5.000 E R$7.000,00"> Entre R$5.000 E R$7.000,00</label>
+          <label><input type="radio" name="renda" value="MAIS DE R$7.000,00"> MAIS DE R$7.000,00</label>
+        </div>
+        <small class="lc-error" data-for="renda"></small>
+      </fieldset>
+    </div>
+
+    <!-- STEP 7: Cartão de crédito -->
+    <div class="lc-step" data-step="7">
+      <fieldset class="lc-field">
+        <legend><span class="lc-required">*</span> Você tem cartão de crédito?</legend>
+        <div class="lc-options">
+          <label><input type="radio" name="cartao_credito" value="Sim" required> Sim</label>
+          <label><input type="radio" name="cartao_credito" value="Não"> Não</label>
+        </div>
+        <small class="lc-error" data-for="cartao_credito"></small>
+      </fieldset>
+    </div>
+
+    <!-- STEP 8: Escolaridade -->
+    <div class="lc-step" data-step="8">
+      <fieldset class="lc-field">
+        <legend><span class="lc-required">*</span> Qual sua escolaridade?</legend>
+        <div class="lc-options lc-columns">
+          <label><input type="radio" name="escolaridade" value="Nunca estudei" required> Nunca estudei</label>
+          <label><input type="radio" name="escolaridade" value="Primeiro grau"> Primeiro grau</label>
+          <label><input type="radio" name="escolaridade" value="Segundo grau"> Segundo grau</label>
+          <label><input type="radio" name="escolaridade" value="Faculdade Incompleta"> Faculdade Incompleta</label>
+          <label><input type="radio" name="escolaridade" value="Faculdade Completa"> Faculdade Completa</label>
+          <label><input type="radio" name="escolaridade" value="Pós Graduação Incompleta"> Pós Graduação Incompleta</label>
+          <label><input type="radio" name="escolaridade" value="Pós Graduação Completa"> Pós Graduação Completa</label>
+        </div>
+        <small class="lc-error" data-for="escolaridade"></small>
+      </fieldset>
+    </div>
+
+    <!-- STEP 9: Como conheceu -->
+    <div class="lc-step" data-step="9">
+      <fieldset class="lc-field">
+        <legend><span class="lc-required">*</span> Como você conheceu a Cláudia?</legend>
+        <div class="lc-options">
+          <label><input type="radio" name="origem" value="Instagram" required> Instagram</label>
+          <label><input type="radio" name="origem" value="Youtube"> YouTube</label>
+          <label><input type="radio" name="origem" value="Facebook"> Facebook</label>
+          <label><input type="radio" name="origem" value="Indicação"> Indicação</label>
+        </div>
+        <small class="lc-error" data-for="origem"></small>
+      </fieldset>
+    </div>
+
+    <!-- STEP 10: Tempo que conhece -->
+    <div class="lc-step" data-step="10">
+      <fieldset class="lc-field">
+        <legend><span class="lc-required">*</span> Há quanto tempo você conhece a Cláudia?</legend>
+        <div class="lc-options">
+          <label><input type="radio" name="tempo_conhecimento" value="Menos de 3 meses" required> Menos de 3 meses</label>
+          <label><input type="radio" name="tempo_conhecimento" value="De 3 meses a 1 ano"> De 3 meses a 1 ano</label>
+          <label><input type="radio" name="tempo_conhecimento" value="De 1 ano a 3 anos"> De 1 ano a 3 anos</label>
+          <label><input type="radio" name="tempo_conhecimento" value="Conheci agora durante a Jornada O Bom do Alzheimer"> Conheci agora durante a Jornada O Bom do Alzheimer</label>
+        </div>
+        <small class="lc-error" data-for="tempo_conhecimento"></small>
+      </fieldset>
+    </div>
+
+    <!-- STEP 11: Nova pergunta (mentoria + curso) -->
+    <div class="lc-step" data-step="11">
+      <fieldset class="lc-field">
+        <legend><span class="lc-required">*</span> Se você tivesse a oportunidade de participar de uma mentoria + curso online que te dê todo apoio, acolhimento e suporte, além de te apresentar a jornada completa e prática para desenvolver a paciência, e criar uma relação mais respeitosa com seu familiar, você participaria?</legend>
+        <div class="lc-options">
+          <label><input type="radio" name="mentoria_interesse" value="E o que eu mais quero, já tenho certeza que vou participar" required> E o que eu mais quero, já tenho certeza que vou participar</label>
+          <label><input type="radio" name="mentoria_interesse" value="Eu tenho interesse, mas preciso saber mais"> Eu tenho interesse, mas preciso saber mais</label>
+          <label><input type="radio" name="mentoria_interesse" value="Tenho interesse apenas na Imersão, não pretendo dar um próximo passo"> Tenho interesse apenas na Imersão, não pretendo dar um próximo passo</label>
+        </div>
+        <small class="lc-error" data-for="mentoria_interesse"></small>
+      </fieldset>
+    </div>
+
+    <!-- STEP 12: Reclamações -->
+    <div class="lc-step" data-step="12">
+      <fieldset class="lc-field">
+        <legend><span class="lc-required">*</span> Marque abaixo suas maiores reclamações em relação aos cuidados com um paciente com demência</legend>
+        <div class="lc-options lc-columns">
+          <label><input type="checkbox" name="reclamacoes" value="Agressividade" required> Agressividade</label>
+          <label><input type="checkbox" name="reclamacoes" value="Alteração de humor"> Alteração de humor</label>
+          <label><input type="checkbox" name="reclamacoes" value="Sono"> Sono</label>
+          <label><input type="checkbox" name="reclamacoes" value="Alimentação"> Alimentação</label>
+          <label><input type="checkbox" name="reclamacoes" value="Delírios"> Delírios</label>
+          <label><input type="checkbox" name="reclamacoes" value="Hora do banho"> Hora do banho</label>
+          <label><input type="checkbox" name="reclamacoes" value="A sua aceitação da doença"> A sua aceitação da doença</label>
+          <label><input type="checkbox" name="reclamacoes" value="A sua paciência"> A sua paciência</label>
+          <label class="lc-outro">
+            <input type="checkbox" id="reclamacoes_outro_chk" value="Outro"> Outro
+            <input type="text" id="reclamacoes_outro_txt" placeholder="Descreva o 'Outro'" aria-label="Outro">
+          </label>
+        </div>
+        <small class="lc-error" data-for="reclamacoes"></small>
+      </fieldset>
+    </div>
+
+    <!-- STEP 13: Maior desejo -->
+    <div class="lc-step" data-step="13">
+      <div class="lc-field">
+        <label for="maior_desejo"><span class="lc-required">*</span> Qual seu maior desejo em relação a quem você cuida?</label>
+        <textarea id="maior_desejo" name="maior_desejo" required rows="3" placeholder="Ex.: mais tranquilidade nas rotinas, redução de agitação, etc."></textarea>
+        <small class="lc-error" data-for="maior_desejo"></small>
+      </div>
+    </div>
+
+    <!-- STEP 14: Desejo na Super Live -->
+    <div class="lc-step" data-step="14">
+      <div class="lc-field">
+        <label for="desejo_superlive"><span class="lc-required">*</span> Qual é o seu principal desejo ao participar da Super Live?</label>
+        <input type="text" id="desejo_superlive" name="desejo_superlive" required placeholder="Ex.: aprender técnicas práticas; mais tranquilidade no dia a dia; etc.">
+        <small class="lc-error" data-for="desejo_superlive"></small>
+      </div>
+    </div>
+
+    <!-- Ações -->
+    <div class="lc-actions">
+      <div class="lc-nav">
+        <button type="button" class="lc-btn-secondary lc-prev" disabled>← Voltar</button>
+        <button type="button" class="lc-btn lc-next">Avançar →</button>
+      </div>
+      <button type="submit" class="lc-btn lc-submit" hidden>🔒 ENTRAR AGORA NO GRUPO VIP<span class="lc-mobile-break" aria-hidden="true"><br></span> DA SUPER LIVE</button>
+      <p class="lc-msg" id="lc-success" hidden>✅ Obrigado! Seus dados foram enviados com sucesso.</p>
+      <p class="lc-msg lc-error" id="lc-fail" hidden>❌ Ocorreu um erro ao enviar. Tente novamente.</p>
+    </div>
+  </form>
+</section>
+
+<style>
+  :root{
+    --lc-brand:#37CA2A;
+    --lc-brand-2:#2BA122;
+    --lc-bg:#ffffff;
+    --lc-text:#0f172a;
+    --lc-muted:#64748b;
+    --lc-border:#e2e8f0;
+    --lc-error:#b91c1c;
+  }
+  /* Garante que qualquer [hidden] suma, mesmo com estilos do tema */
+  [hidden]{display:none !important;}
+
+  .lc-hp{position:absolute !important; left:-9999px !important; opacity:0 !important;}
+  .lc-form-wrap{max-width:860px;margin:0 auto;padding:24px;background:var(--lc-bg);color:var(--lc-text)}
+  .lc-title{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 6px;font-weight:700}
+  .lc-intro{color:var(--lc-muted);margin:0 0 12px}
+  .lc-field{margin:16px 0}
+  .lc-required{color:var(--lc-brand);margin-right:6px}
+  .lc-field label,.lc-field legend{display:block;font-weight:600;margin:0 0 8px}
+  .lc-options{display:grid;gap:10px}
+  .lc-columns{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+  input[type="text"],input[type="email"],textarea{
+    width:100%;padding:12px 14px;border:1px solid var(--lc-border);border-radius:12px;
+    outline:none;transition:border-color .2s, box-shadow .2s;background:#fff
+  }
+  input:focus, textarea:focus{border-color:var(--lc-brand);box-shadow:0 0 0 3px color-mix(in oklab, var(--lc-brand) 25%, transparent)}
+  .lc-outro{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:8px}
+  .lc-outro input[type="text"]{display:none}
+  .lc-error{color:var(--lc-error);font-size:.9rem;margin-top:6px}
+  .lc-actions{display:grid;gap:10px;align-items:center;margin-top:22px}
+  .lc-btn{
+    appearance:none;border:0;border-radius:999px;padding:12px 20px;font-weight:700;cursor:pointer;
+    background:linear-gradient(135deg,var(--lc-brand),var(--lc-brand-2));color:#fff;
+    max-width:100%;overflow-wrap:anywhere;box-sizing:border-box
+  }
+  .lc-btn:disabled{opacity:.6;cursor:not-allowed}
+  .lc-submit{
+    width:100%;display:block;text-align:center
+  }
+  .lc-mobile-break{display:none}
+  .lc-msg{margin:6px 0 0}
+  .lc-options label{display:flex;gap:8px;align-items:flex-start}
+  .lc-options input{margin-top:3px}
+
+  /* === Wizard === */
+  .lc-step{display:none}
+  .lc-step.active{display:block}
+  .lc-nav{display:flex; gap:10px; align-items:center; justify-content:space-between}
+  .lc-btn-secondary{
+    appearance:none;border:1px solid var(--lc-border);border-radius:999px;
+    padding:12px 20px;font-weight:700;background:#fff;color:var(--lc-text)
+  }
+  .lc-submit[hidden]{display:none !important;}
+
+  /* === Progress Bar === */
+  .lc-progress{
+    position:relative;
+    width:100%;
+    height:12px;
+    background:var(--lc-border);
+    border-radius:999px;
+    overflow:hidden;
+    margin:10px 0 18px;
+  }
+  .lc-progress-bar{
+    height:100%;
+    width:0%;
+    background:linear-gradient(135deg,var(--lc-brand),var(--lc-brand-2));
+    transition:width .3s ease;
+  }
+  .lc-progress-text{
+    position:absolute;
+    top:-24px;
+    right:0;
+    font-size:.9rem;
+    color:var(--lc-muted);
+  }
+
+  @media (max-width: 520px){
+    .lc-submit{
+      max-width:330px;
+      margin:0 auto;
+      width:100%;
+    }
+    .lc-mobile-break{display:inline}
+  }
+</style>
+
+  <script>
+  (() => {
+  const FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbw9coO7au_cNNuis6LGVOZT_fLjLN5KI6rEQfCLVdjYFRQKNA694CJXPGBVdAoaDSxQ/exec";
+  const REDIRECT_URL = "https://sndflw.com/i/blacklovecare";
+  function redirectAfterSuccess(delayMs = 150) {
+    try {
+      const finalUrl = new URL(REDIRECT_URL);
+      const currentQs = new URLSearchParams(window.location.search);
+      for (const [k, v] of currentQs.entries()) finalUrl.searchParams.append(k, v);
+      setTimeout(() => window.location.replace(finalUrl.toString()), delayMs);
+    } catch {
+      setTimeout(() => { window.location.href = REDIRECT_URL; }, delayMs);
+    }
+  }
+
+  const form = document.getElementById('lc-form');
+  const successEl = document.getElementById('lc-success');
+  const failEl = document.getElementById('lc-fail');
+  const hp = document.getElementById('lc-website');
+
+  const steps = Array.from(form.querySelectorAll('.lc-step'));
+  let current = 0;
+
+  const btnPrev = form.querySelector('.lc-prev');
+  const btnNext = form.querySelector('.lc-next');
+  const btnSubmit = form.querySelector('.lc-submit');
+
+  const prog = document.querySelector('.lc-progress');
+  const progBar = document.querySelector('.lc-progress-bar');
+  const progText = document.querySelector('.lc-progress-text');
+
+  function setProgress(i){
+    const total = steps.length;
+    const stepNumber = i + 1;
+    const pct = Math.round((stepNumber / total) * 100);
+    progBar.style.width = pct + '%';
+    prog.setAttribute('aria-valuenow', String(pct));
+    progText.textContent = `Pergunta ${stepNumber} de ${total}`;
+  }
+
+  function focusFirstInteractive(stepEl){
+    const first = stepEl.querySelector('input, textarea, select');
+    if (first) first.focus({preventScroll:true});
+  }
+
+  function showStep(i){
+    steps.forEach((s, idx) => s.classList.toggle('active', idx === i));
+    const isLast = (i === steps.length - 1);
+    btnPrev.disabled = (i === 0);
+    btnNext.hidden = isLast;
+    btnSubmit.hidden = !isLast;
+    successEl.hidden = true;
+    failEl.hidden = true;
+    focusFirstInteractive(steps[i]);
+    setProgress(i);
+  }
+
+  const outroChk = document.getElementById('reclamacoes_outro_chk');
+  const outroTxt = document.getElementById('reclamacoes_outro_txt');
+  if (outroChk && outroTxt) {
+    outroChk.addEventListener('change', () => {
+      outroTxt.style.display = outroChk.checked ? 'block' : 'none';
+      if (!outroChk.checked) outroTxt.value = '';
+    });
+  }
+
+  function setError(fieldName, msg){
+    const err = form.querySelector(`.lc-error[data-for="${fieldName}"]`);
+    if (err) err.textContent = msg || "";
+  }
+
+  function clearErrors(){
+    form.querySelectorAll('.lc-error').forEach(el => el.textContent = "");
+  }
+
+  function validateStep(stepEl){
+    let ok = true;
+    stepEl.querySelectorAll('.lc-error').forEach(el => el.textContent = "");
+    const fields = stepEl.querySelectorAll('input, textarea, select');
+    fields.forEach(el => {
+      const name = el.name || el.id;
+      if (el.type === 'email'){
+        const val = (el.value || '').trim();
+        if (!val || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+          ok = false; setError('email', 'Informe um e-mail válido em "Endereço de e-mail".');
+        }
+      }
+      if ((el.tagName === 'INPUT' && (el.type === 'text')) || el.tagName === 'TEXTAREA'){
+        if (el.required && !(el.value || '').trim()){
+          ok = false; setError(el.id || name, 'Preencha este campo.');
+        }
+      }
+    });
+    const radioGroups = Array.from(stepEl.querySelectorAll('input[type="radio"]'))
+      .reduce((acc, r) => (acc.add(r.name), acc), new Set());
+    radioGroups.forEach(group => {
+      const required = stepEl.querySelector(`input[type="radio"][name="${group}"][required]`);
+      if (required){
+        const checked = form.querySelector(`input[name="${group}"]:checked`);
+        if (!checked){ ok = false; setError(group, 'Selecione uma opção.'); }
+      }
+    });
+    if (stepEl.querySelector('input[name="reclamacoes"]')){
+      const reclams = [...form.querySelectorAll('input[name="reclamacoes"]:checked')];
+      if (reclams.length === 0 && !(outroChk && outroChk.checked)){
+        ok=false; setError('reclamacoes', 'Selecione ao menos uma reclamação.');
+      }
+      if (outroChk && outroChk.checked && !outroTxt.value.trim()){
+        ok=false; setError('reclamacoes', 'Descreva o campo "Outro".');
+      }
+    }
+    if (hp && hp.value.trim() !== "") ok = false;
+    if (!ok){
+      failEl.textContent = "Por favor, corrija os campos destacados.";
+      failEl.hidden = false;
+    } else {
+      failEl.hidden = true;
+    }
+    return ok;
+  }
+
+  function validate(){
+    let ok = true;
+    clearErrors();
+    const requiredText = [
+      {id:'email', label:'Endereço de e-mail'},
+      {id:'nome', label:'Seu nome'},
+      {id:'maior_desejo', label:'Qual seu maior desejo?'},
+      {id:'desejo_superlive', label:'Seu principal desejo na Super Live'}
+    ];
+    requiredText.forEach(({id,label}) => {
+      const el = document.getElementById(id);
+      if (!el || !el.value.trim()){
+        ok=false; setError(id, `Preencha o campo "${label}".`);
+      } else if (el.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(el.value.trim())){
+        ok=false; setError(id, `Informe um e-mail válido em "${label}".`);
+      }
+    });
+    const requiredRadios = [
+      {name:'idade', label:'Sua idade'},
+      {name:'cuida', label:'Você cuida de alguém...'},
+      {name:'plano', label:'Plano de saúde'},
+      {name:'renda', label:'Renda mensal'},
+      {name:'cartao_credito', label:'Você tem cartão de crédito?'},
+      {name:'escolaridade', label:'Escolaridade'},
+      {name:'origem', label:'Como conheceu a Cláudia'},
+      {name:'tempo_conhecimento', label:'Há quanto tempo conhece a Cláudia'},
+      {name:'mentoria_interesse', label:'Pergunta sobre mentoria + curso'}
+    ];
+    requiredRadios.forEach(({name,label})=>{
+      const checked = form.querySelector(`input[name="${name}"]:checked`);
+      if(!checked){ ok=false; setError(name, `Selecione uma opção em "${label}".`); }
+    });
+    const reclams = [...form.querySelectorAll('input[name="reclamacoes"]:checked')];
+    if (reclams.length === 0 && !(outroChk && outroChk.checked)){
+      ok=false; setError('reclamacoes', 'Selecione ao menos uma reclamação.');
+    }
+    if (outroChk && outroChk.checked && !outroTxt.value.trim()){
+      ok=false; setError('reclamacoes', 'Descreva o campo "Outro".');
+    }
+    if (hp && hp.value.trim() !== "") { ok=false; }
+    if (!ok){
+      failEl.textContent = "Por favor, corrija os campos destacados.";
+      failEl.hidden = false;
+    }
+    return ok;
+  }
+
+  function collectData(){
+    const data = {};
+    ['email','nome','maior_desejo','desejo_superlive','maior_expectativa']
+    .forEach(id=>{
+      const el = document.getElementById(id);
+      if (el) data[id] = (el.value || '').trim();
+    });
+    ['idade','cuida','plano','renda','cartao_credito','escolaridade','origem','tempo_conhecimento','mentoria_interesse']
+    .forEach(name=>{
+      const checked = form.querySelector(`input[name="${name}"]:checked`);
+      data[name] = checked ? checked.value : '';
+    });
+    const checks = [...form.querySelectorAll('input[name="reclamacoes"]:checked')].map(c=>c.value);
+    if (outroChk && outroChk.checked && outroTxt.value.trim()){
+      checks.push(`Outro: ${outroTxt.value.trim()}`);
+    }
+    data['reclamacoes'] = checks;
+    data['_meta'] = {
+      form: 'Ficha de Acesso VIP — Super Live de Black Friday',
+      evento: 'O Bom do Alzheimer — Super Live BF',
+      timestamp: new Date().toISOString()
+    };
+    return data;
+  }
+
+  btnPrev.addEventListener('click', () => {
+    if (current > 0){ current--; showStep(current); }
+  });
+  btnNext.addEventListener('click', () => {
+    const stepEl = steps[current];
+    if (validateStep(stepEl)){
+      if (current < steps.length - 1){ current++; showStep(current); }
+    }
+  });
+  form.addEventListener('submit', async (e)=>{
+    e.preventDefault();
+    successEl.hidden = true; failEl.hidden = true;
+    if (!validate()) return;
+    const payload = collectData();
+    const btns = form.querySelectorAll('.lc-btn, .lc-btn-secondary');
+    btns.forEach(b => b.disabled = true);
+    try{
+      const resp = await fetch(FORM_ENDPOINT, {
+        method: 'POST',
+        body: JSON.stringify(payload)
+      });
+      const body = (await resp.text() || '').trim();
+      if (!/^ok\b/i.test(body)) throw new Error(body || 'Falha no envio');
+      successEl.hidden = false;
+      form.reset();
+      if (outroTxt) outroTxt.style.display='none';
+      redirectAfterSuccess(150);
+    }catch(err){
+      console.error(err);
+      failEl.textContent = "Não foi possível enviar agora. " + String(err.message || '');
+      failEl.hidden = false;
+    }finally{
+      btns.forEach(b => b.disabled = false);
+    }
+  });
+  showStep(current);
+  })();
+  </script>
